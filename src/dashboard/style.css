@@ -1,0 +1,526 @@
+/* job-sniffer-boi dashboard: one dark palette. Contrast pairs are checked in test/dashboard-html.test.ts. */
+
+:root {
+  color-scheme: dark;
+  --bg: #0f1216;
+  --surface: #171b21;
+  --raised: #1f242c;
+  --divider: #2c323c;
+  --control: #6b7585;
+  --text: #e6e9ee;
+  --muted: #9aa3b2;
+  --link: #8cb8ff;
+  --link-visited: #c3a6ff;
+  --focus: #ffd166;
+  --green-fg: #86e0a8;
+  --green-bg: #123222;
+  --amber-fg: #f2c46d;
+  --amber-bg: #3a2b0c;
+  --red-fg: #ffa3a3;
+  --red-bg: #3d1717;
+  --blue-fg: #9cc4ff;
+  --blue-bg: #15284a;
+  --violet-fg: #cdb4ff;
+  --violet-bg: #2b1f4a;
+  --grey-fg: #c5ccd6;
+  --grey-bg: #262c35;
+}
+
+/* Base */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    15px/1.5 system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 60rem;
+  padding: 1rem;
+}
+
+main.wide {
+  max-width: 90rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  margin: 0.5rem 0;
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin: 0 0 0.75rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+}
+
+h4 {
+  font-size: 0.95rem;
+  margin: 0.75rem 0 0.25rem;
+  color: var(--muted);
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+
+ul,
+ol {
+  margin: 0 0 0.75rem;
+  padding-left: 1.4rem;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: var(--raised);
+  padding: 0 0.25rem;
+  border-radius: 0.25rem;
+}
+
+a {
+  color: var(--link);
+}
+
+a:visited {
+  color: var(--link-visited);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Header and breadcrumb */
+
+.top {
+  background: var(--raised);
+  border-bottom: 1px solid var(--divider);
+  padding: 0.6rem 1rem;
+}
+
+.top .home {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.crumbs {
+  color: var(--muted);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.summary {
+  color: var(--muted);
+}
+
+/* Controls */
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--control);
+  border-radius: 0.35rem;
+  padding: 0.3rem 0.5rem;
+}
+
+textarea {
+  width: 100%;
+  min-height: 8rem;
+}
+
+button {
+  cursor: pointer;
+  background: var(--link);
+  border-color: var(--link);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  align-items: center;
+  background: var(--raised);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.filters input[type="search"] {
+  min-width: 14rem;
+}
+
+.filters fieldset {
+  border: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+
+.filters legend {
+  color: var(--muted);
+  float: left;
+  padding: 0;
+}
+
+.filters input[type="checkbox"] {
+  accent-color: var(--link);
+}
+
+/* Cards */
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--divider);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 0 0 1rem;
+}
+
+.card form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  align-items: center;
+}
+
+.card form label[for="note"] {
+  flex-basis: 100%;
+  margin-bottom: -0.4rem;
+}
+
+/* Badges: each carries text, so color is never the only signal. */
+
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0 0.45rem;
+  border-radius: 0.6rem;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.badge-new {
+  color: var(--blue-fg);
+  background: var(--blue-bg);
+}
+
+.badge-filtered,
+.badge-gone {
+  color: var(--red-fg);
+  background: var(--red-bg);
+}
+
+.badge-unknown,
+.badge-disqualified {
+  color: var(--amber-fg);
+  background: var(--amber-bg);
+}
+
+.badge-passed {
+  color: var(--green-fg);
+  background: var(--green-bg);
+}
+
+.company-more {
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+}
+
+.company-more summary {
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.company-more ul {
+  margin: 0.3rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.company-more li {
+  margin: 0.2rem 0;
+}
+
+.more-score {
+  display: inline-block;
+  min-width: 1.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.badge-postings {
+  color: var(--grey-fg);
+  background: var(--grey-bg);
+}
+
+.status-new {
+  color: var(--grey-fg);
+  background: var(--grey-bg);
+  border-color: var(--control);
+}
+
+.status-interesting {
+  color: var(--amber-fg);
+  background: var(--amber-bg);
+}
+
+.status-applied {
+  color: var(--green-fg);
+  background: var(--green-bg);
+}
+
+.status-rejected {
+  color: var(--violet-fg);
+  background: var(--violet-bg);
+}
+
+.marks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.2rem;
+}
+
+/* The badges under a page title keep the gap the cards keep between each other. */
+h1 + .marks:not(:empty) {
+  margin-bottom: 1rem;
+}
+
+/* Tables */
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: var(--surface);
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--divider);
+}
+
+th {
+  background: var(--raised);
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* The offer list */
+
+.offers {
+  table-layout: fixed;
+}
+
+.c-score {
+  width: 4.5rem;
+}
+
+.c-company {
+  width: 11%;
+}
+
+.c-loc {
+  width: 15%;
+}
+
+.c-comp {
+  width: 13%;
+}
+
+.c-status {
+  width: 7.5rem;
+}
+
+.c-seen,
+.c-post {
+  width: 6.5rem;
+}
+
+.offers th.c-score,
+.offers td.c-score {
+  text-align: right;
+}
+
+td.c-score {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.score-high {
+  color: var(--green-fg);
+}
+
+.score-mid {
+  color: var(--amber-fg);
+}
+
+.score-low {
+  color: var(--grey-fg);
+}
+
+td.c-title a {
+  font-weight: 600;
+}
+
+td.c-title,
+td.c-loc,
+td.c-comp {
+  overflow-wrap: anywhere;
+}
+
+/* A company name breaks inside a word only when the word does not fit the column. */
+td.c-company {
+  overflow-wrap: break-word;
+}
+
+td.c-seen {
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.more {
+  color: var(--muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+tr.muted td {
+  color: var(--muted);
+}
+
+/* Offer and company pages */
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.3rem 1rem;
+  margin: 0;
+}
+
+dt {
+  color: var(--muted);
+}
+
+dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.weighted {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.description {
+  white-space: pre-wrap;
+  font: inherit;
+  max-width: 75ch;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.sources {
+  overflow-wrap: anywhere;
+}
+
+/* Medium width: Seen and Posting are on the offer page. */
+
+@media (max-width: 64rem) {
+  .offers .c-seen,
+  .offers .c-post {
+    display: none;
+  }
+
+  /* 11 % of a medium table is too narrow for a name like "ClickHouse". */
+  .c-company {
+    width: 8rem;
+  }
+}
+
+/* Narrow: every row becomes a stacked card. */
+
+@media (max-width: 40rem) {
+  .offers,
+  .offers tbody,
+  .offers tr,
+  .offers td {
+    display: block;
+    width: auto;
+  }
+
+  .offers thead,
+  .offers colgroup {
+    display: none;
+  }
+
+  .offers tr {
+    border: 1px solid var(--divider);
+    border-radius: 0.5rem;
+    margin-bottom: 0.75rem;
+    background: var(--surface);
+  }
+
+  .offers td,
+  .offers td.c-score,
+  .offers td.c-seen,
+  .offers td.c-post {
+    display: block;
+    border: 0;
+    padding: 0.2rem 0.75rem;
+    text-align: left;
+  }
+
+  .offers td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 400;
+  }
+
+  .offers {
+    background: transparent;
+  }
+
+  dl {
+    grid-template-columns: 1fr;
+  }
+}

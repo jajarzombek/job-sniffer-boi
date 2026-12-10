@@ -1,0 +1,9 @@
+{
+  "kind": "agency",
+  "summary": "Deliberately invalid recording: kind is not in the schema.",
+  "hiresInCountry": "yes",
+  "ats": "unknown",
+  "atsSlug": null,
+  "careersUrl": null,
+  "reason": "Tests that a schema-invalid answer is a failed verification."
+}

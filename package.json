@@ -1,0 +1,36 @@
+{
+  "name": "job-sniffer-boi",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local radar for fully remote jobs open to the country you work from, with company research that supports a job decision.",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "check": "node scripts/check-node.js && npm run format:check && npm run lint && npm run typecheck && npm run knip && npm test && npm run audit",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "knip": "knip",
+    "test": "node --test",
+    "audit": "npm audit --audit-level=high",
+    "fix": "prettier --write . && eslint . --fix",
+    "scan": "node src/cli.ts scan",
+    "scan:fixtures": "node src/cli.ts scan --fixtures",
+    "research": "node src/cli.ts research",
+    "research:fixtures": "node src/cli.ts research --fixtures",
+    "dashboard": "node src/cli.ts dashboard",
+    "config:check": "node src/cli.ts config-check"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.4",
+    "eslint": "10.16.0",
+    "knip": "6.50.0",
+    "prettier": "3.10.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

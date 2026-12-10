@@ -1,0 +1,72 @@
+{
+  "summary": "Resend is a developer-focused email API company, small and venture-funded, with a fully remote engineering team.",
+  "website": "https://resend.com",
+  "sections": {
+    "product_customers": [
+      {
+        "text": "Sells a transactional email API with SDKs for Node, Python and other languages, aimed at developers and startups.",
+        "sources": [
+          "https://resend.com/docs/introduction"
+        ]
+      },
+      {
+        "text": "Maintains React Email, an open source library for building email templates with React components.",
+        "sources": [
+          "https://react.email/",
+          "https://github.com/resend/react-email"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "text": "The engineering blog describes moving email sending to a queue-based pipeline to handle traffic spikes.",
+        "sources": [
+          "https://resend.com/blog"
+        ]
+      }
+    ],
+    "funding_revenue": [
+      {
+        "text": "Raised a seed round and a Series A from well-known venture investors; revenue figures are not public.",
+        "sources": [
+          "https://resend.com/blog",
+          "https://www.crunchbase.com/organization/resend"
+        ]
+      }
+    ],
+    "layoffs": [],
+    "employee_reviews": [
+      {
+        "text": "Few public employee reviews exist; the ones found praise ownership and a small, senior team.",
+        "sources": [
+          "https://www.glassdoor.com/Overview/Working-at-Resend.htm"
+        ]
+      }
+    ],
+    "remote_culture": [
+      {
+        "text": "Job posts describe the team as fully remote with members across the Americas and Europe.",
+        "sources": [
+          "https://jobs.ashbyhq.com/resend"
+        ]
+      }
+    ],
+    "hiring_country": [],
+    "engineering_practices": [
+      {
+        "text": "Public repositories show changes landing through pull requests with review and automated tests in CI.",
+        "sources": [
+          "https://github.com/resend/react-email"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "text": "A small company in a crowded email market, competing with larger providers on price and deliverability.",
+        "sources": [
+          "https://resend.com/pricing"
+        ]
+      }
+    ]
+  }
+}

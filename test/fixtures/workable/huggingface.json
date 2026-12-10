@@ -1,0 +1,74 @@
+{
+  "name": "Hugging Face",
+  "jobs": [
+    {
+      "title": "Open-Source Machine Learning Engineer - EMEA Remote",
+      "shortcode": "81B46579FE",
+      "employment_type": "Full-time",
+      "telecommuting": true,
+      "department": "Open Source",
+      "url": "https://apply.workable.com/j/81B46579FE",
+      "shortlink": "https://apply.workable.com/j/81B46579FE",
+      "published_on": "2026-05-29",
+      "country": "France",
+      "city": "Paris",
+      "state": "Île-de-France",
+      "locations": [
+        {
+          "country": "France",
+          "countryCode": "FR",
+          "city": "Paris",
+          "region": "Île-de-France",
+          "hidden": false
+        }
+      ],
+      "description": "<p>You will work on open-source machine learning libraries &amp; interact with their contributors.</p><h3>Requirements</h3><ul> <li>Experience with Python.</li> <li>Care for open source.</li> </ul>"
+    },
+    {
+      "title": "Senior Open-Source Python Engineer, ML Developer Tools - EMEA Remote",
+      "shortcode": "DB4D7C0EC8",
+      "employment_type": "Full-time",
+      "telecommuting": true,
+      "department": "Product",
+      "url": "https://apply.workable.com/j/DB4D7C0EC8",
+      "shortlink": "https://apply.workable.com/j/DB4D7C0EC8",
+      "published_on": "2026-09-21",
+      "country": "France",
+      "city": "",
+      "state": "",
+      "locations": [
+        {
+          "country": "France",
+          "countryCode": "FR",
+          "city": "",
+          "region": null,
+          "hidden": true
+        }
+      ],
+      "description": "<p>You will build developer tools for machine learning.</p>"
+    },
+    {
+      "title": "Wild Card",
+      "shortcode": "0BD8C06DB3",
+      "employment_type": "Full-time",
+      "telecommuting": true,
+      "department": "Wild Card",
+      "url": "https://apply.workable.com/j/0BD8C06DB3",
+      "shortlink": "https://apply.workable.com/j/0BD8C06DB3",
+      "published_on": "2024-10-17",
+      "country": "United States",
+      "city": "",
+      "state": "",
+      "locations": [
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "city": "",
+          "region": null,
+          "hidden": false
+        }
+      ],
+      "description": "<p>Apply to this job if you do not see a fitting role.</p>"
+    }
+  ]
+}

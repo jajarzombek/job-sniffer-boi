@@ -1,0 +1,13 @@
+[
+  { "name": "n8n", "ats": "ashby", "slug": "n8n" },
+  { "name": "Resend", "ats": "ashby", "slug": "resend" },
+  { "name": "ClickHouse", "ats": "ashby", "slug": "clickhouse" },
+  { "name": "GitLab", "ats": "greenhouse", "slug": "gitlab" },
+  { "name": "Spotify", "ats": "lever", "slug": "spotify" },
+  { "name": "Hugging Face", "ats": "workable", "slug": "huggingface" },
+  { "name": "Broken Shape", "ats": "ashby", "slug": "broken-shape" },
+  { "name": "Broken Greenhouse", "ats": "greenhouse", "slug": "broken-shape" },
+  { "name": "Broken Lever", "ats": "lever", "slug": "broken-shape" },
+  { "name": "Broken Workable", "ats": "workable", "slug": "broken-shape" },
+  { "name": "Missing", "ats": "ashby", "slug": "missing" }
+]

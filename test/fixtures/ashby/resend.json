@@ -1,0 +1,62 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "8c290ac4-22b4-4072-86e0-b6f5a97213d6",
+      "title": "Security Engineer, Platform",
+      "department": "Engineering",
+      "team": "Engineering",
+      "employmentType": "FullTime",
+      "location": "Europe",
+      "secondaryLocations": [],
+      "publishedAt": "2026-06-03T19:40:42.916+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/resend/8c290ac4-22b4-4072-86e0-b6f5a97213d6",
+      "applyUrl": "https://jobs.ashbyhq.com/resend/8c290ac4-22b4-4072-86e0-b6f5a97213d6/application",
+      "descriptionPlain": "Resend is growing fast, and there are now over 4 million developers using it.",
+      "compensation": {
+        "compensationTierSummary": null
+      }
+    },
+    {
+      "id": "6589bee8-3ec9-4620-90b6-890b23464c4d",
+      "title": "Backend Engineer",
+      "department": "Engineering",
+      "team": "Product",
+      "employmentType": "FullTime",
+      "location": "Europe",
+      "secondaryLocations": [],
+      "publishedAt": "2026-09-18T15:02:39.701+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/resend/6589bee8-3ec9-4620-90b6-890b23464c4d",
+      "applyUrl": "https://jobs.ashbyhq.com/resend/6589bee8-3ec9-4620-90b6-890b23464c4d/application",
+      "descriptionPlain": "Resend is growing fast, and there are now over 4 million developers using it.",
+      "compensation": {
+        "compensationTierSummary": null
+      }
+    },
+    {
+      "id": "a9fc1d02-cace-4be9-8d3d-16f4fb137b39",
+      "title": "Platform Engineer",
+      "department": "Engineering",
+      "team": "Platform",
+      "employmentType": "FullTime",
+      "location": "Americas",
+      "secondaryLocations": [],
+      "publishedAt": "2026-10-09T19:00:12.048+00:00",
+      "isListed": false,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/resend/a9fc1d02-cace-4be9-8d3d-16f4fb137b39",
+      "applyUrl": "https://jobs.ashbyhq.com/resend/a9fc1d02-cace-4be9-8d3d-16f4fb137b39/application",
+      "descriptionPlain": "Resend is growing fast, and there are now over 4 million developers using it.",
+      "compensation": {
+        "compensationTierSummary": null
+      }
+    }
+  ]
+}

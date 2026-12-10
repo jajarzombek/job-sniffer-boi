@@ -1,0 +1,6 @@
+[
+  { "name": "ClickHouse", "ats": "ashby", "slug": "clickhouse" },
+  { "name": "GitLab", "ats": "greenhouse", "slug": "gitlab" },
+  { "name": "Spotify", "ats": "lever", "slug": "spotify" },
+  { "name": "Hugging Face", "ats": "workable", "slug": "huggingface" }
+]

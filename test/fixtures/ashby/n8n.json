@@ -1,0 +1,57 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "24ad7d68-fac9-476c-b9fa-3410d73a6d7d",
+      "title": "Staff Platform Engineer, Agentic Engineering",
+      "department": "Engineering",
+      "team": "DevXP",
+      "employmentType": "FullTime",
+      "location": "Germany",
+      "secondaryLocations": [
+        {
+          "location": "Bosnia"
+        },
+        {
+          "location": "Romania"
+        }
+      ],
+      "publishedAt": "2026-11-10T09:57:41.341+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d",
+      "applyUrl": "https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d/application",
+      "descriptionPlain": "The AI orchestration of your wildest imagination.",
+      "compensation": {
+        "compensationTierSummary": "€127.5K – €201.6K • Offers Equity • Multiple Ranges"
+      }
+    },
+    {
+      "id": "2ac306a9-1d24-4b19-8261-32902b7dd423",
+      "title": "Engineering Manager | Remote | Europe",
+      "department": "Engineering",
+      "team": "Engineering",
+      "employmentType": "FullTime",
+      "location": "Germany",
+      "secondaryLocations": [
+        {
+          "location": "Norway"
+        },
+        {
+          "location": "Estonia"
+        }
+      ],
+      "publishedAt": "2026-10-20T16:37:33.845+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423",
+      "applyUrl": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423/application",
+      "descriptionPlain": "The AI orchestration of your wildest imagination.",
+      "compensation": {
+        "compensationTierSummary": "€108.6K – €149.3K • Offers Equity • Multiple Ranges"
+      }
+    }
+  ]
+}

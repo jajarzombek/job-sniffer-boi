@@ -1,0 +1,11 @@
+{
+  "ratings": {
+    "stack": { "rating": 3, "reason": "Python and SQL cover only part of the profile's Go-first backend stack." },
+    "salary": { "rating": 5, "reason": "The range starts above the target." },
+    "stability": { "rating": 4, "reason": "A well-funded database company." },
+    "remote_culture": { "rating": 2, "reason": "Frequent on-site client work limits remote work." }
+  },
+  "disqualifiers": [
+    { "name": "travel", "reason": "A forward-deployed role with frequent client visits." }
+  ]
+}

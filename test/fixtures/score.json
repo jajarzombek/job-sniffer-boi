@@ -1,0 +1,15 @@
+{
+  "criteria": [
+    { "key": "stack", "description": "fit of the tech stack with the profile", "weight": 35 },
+    { "key": "salary", "weight": 25 },
+    { "key": "stability", "description": "company stability and potential", "weight": 20 },
+    { "key": "remote_culture", "description": "remote work culture", "weight": 20 }
+  ],
+  "disqualifiers": [
+    {
+      "key": "travel",
+      "description": "travel above 20% of working time, including forward-deployed and consulting roles with regular client visits"
+    }
+  ],
+  "limit": 30
+}

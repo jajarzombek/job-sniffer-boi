@@ -1,0 +1,34 @@
+{
+  "summary": "GitLab sells a DevSecOps platform and is a public company with an all-remote workforce.",
+  "website": "https://about.gitlab.com",
+  "sections": {
+    "product_customers": [
+      {
+        "text": "Sells a single application for source control, CI/CD and security scanning to software teams of all sizes.",
+        "sources": [
+          "https://about.gitlab.com/platform/"
+        ]
+      }
+    ],
+    "projects": [],
+    "funding_revenue": [
+      {
+        "text": "Listed on Nasdaq; reports revenue growth in its quarterly results.",
+        "sources": []
+      }
+    ],
+    "layoffs": [],
+    "employee_reviews": [],
+    "remote_culture": [
+      {
+        "text": "Publishes a public handbook describing asynchronous, all-remote work.",
+        "sources": [
+          "https://handbook.gitlab.com/"
+        ]
+      }
+    ],
+    "hiring_country": [],
+    "engineering_practices": [],
+    "downsides": []
+  }
+}

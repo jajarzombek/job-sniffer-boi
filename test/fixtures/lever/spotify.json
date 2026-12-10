@@ -1,0 +1,92 @@
+[
+  {
+    "id": "cf13d272-92ac-407d-89bf-7f20d20f7961",
+    "text": "Account Executive - Enterprise, Spotify Technology",
+    "hostedUrl": "https://jobs.lever.co/spotify/cf13d272-92ac-407d-89bf-7f20d20f7961",
+    "applyUrl": "https://jobs.lever.co/spotify/cf13d272-92ac-407d-89bf-7f20d20f7961/apply",
+    "createdAt": 1792767393133,
+    "workplaceType": "remote",
+    "country": "US",
+    "categories": {
+      "commitment": "Permanent",
+      "department": "Operations and Business Support",
+      "location": "New York, NY",
+      "team": "Platform",
+      "allLocations": [
+        "New York, NY",
+        "San Francisco, CA"
+      ]
+    },
+    "descriptionPlain": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software.",
+    "description": "<div>Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software.</div>",
+    "lists": [
+      {
+        "text": "What You'll Do",
+        "content": "<ul><li>Identify and pursue new business opportunities with organizations of 1,000+ employees.</li></ul>"
+      }
+    ],
+    "additionalPlain": "The United States base range for this position is $110,392-157,704 plus equity.",
+    "additional": "<div>The United States base range for this position is $110,392-157,704 plus equity.</div>"
+  },
+  {
+    "id": "2a55d6c9-c564-443a-be3e-a3851db5a93b",
+    "text": "Account Executive - Commercial, Spotify Technology",
+    "hostedUrl": "https://jobs.lever.co/spotify/2a55d6c9-c564-443a-be3e-a3851db5a93b",
+    "applyUrl": "https://jobs.lever.co/spotify/2a55d6c9-c564-443a-be3e-a3851db5a93b/apply",
+    "createdAt": 1792767640768,
+    "workplaceType": "hybrid",
+    "country": "US",
+    "categories": {
+      "commitment": "Permanent",
+      "department": "Operations and Business Support",
+      "location": "New York, NY",
+      "team": "Platform",
+      "allLocations": [
+        "New York, NY"
+      ]
+    },
+    "descriptionPlain": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software.",
+    "description": "<div>Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software.</div>",
+    "lists": [
+      {
+        "text": "What You'll Do",
+        "content": "<ul><li>Identify and pursue new business opportunities with companies of fewer than 1,000 employees.</li></ul>"
+      }
+    ],
+    "additionalPlain": "The United States base range for this position is $87,069-$124,385 plus equity.",
+    "additional": "<div>The United States base range for this position is $87,069-$124,385 plus equity.</div>"
+  },
+  {
+    "id": "b24fe5e5-dcb2-4238-a883-5fdb6bd404db",
+    "text": "Accounting Analyst, Content Accounting",
+    "hostedUrl": "https://jobs.lever.co/spotify/b24fe5e5-dcb2-4238-a883-5fdb6bd404db",
+    "applyUrl": "https://jobs.lever.co/spotify/b24fe5e5-dcb2-4238-a883-5fdb6bd404db/apply",
+    "createdAt": 1794565648197,
+    "workplaceType": "hybrid",
+    "country": "US",
+    "categories": {
+      "department": "Finance",
+      "location": "New York, NY",
+      "team": "Accounting",
+      "allLocations": [
+        "New York, NY"
+      ]
+    },
+    "salaryRange": {
+      "min": 75645,
+      "currency": "USD",
+      "interval": "per-year-salary",
+      "max": 94556
+    },
+    "descriptionPlain": "",
+    "description": "",
+    "lists": [
+      {
+        "text": "What You'll do",
+        "content": "<ul><li>Execute the monthly global content accounting close, delivering accurate results on time for reporting, including account reconciliations, roll-forward analyses, and insight-driven flux commentary.</li></ul>"
+      }
+    ],
+    "additionalPlain": "",
+    "additional": ""
+  }
+]

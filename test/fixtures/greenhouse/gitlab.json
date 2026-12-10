@@ -1,0 +1,87 @@
+{
+  "jobs": [
+    {
+      "id": 8773028002,
+      "title": "Intermediate Backend Engineer, Pipeline Authoring",
+      "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8773028002",
+      "location": {
+        "name": "Remote, Spain"
+      },
+      "offices": [
+        {
+          "id": 4019553002,
+          "name": "EMEA"
+        }
+      ],
+      "departments": [
+        {
+          "id": 4034706002,
+          "name": "DevOps Engineering"
+        }
+      ],
+      "updated_at": "2026-11-09T16:32:16-05:00",
+      "first_published": "2026-09-09T10:16:04-04:00",
+      "pay_input_ranges": [],
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;"
+    },
+    {
+      "id": 8943636002,
+      "title": "Candidate Experience Specialist, Team Lead (APJ)",
+      "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8943636002",
+      "location": {
+        "name": "Bangalore, India"
+      },
+      "offices": [
+        {
+          "id": 4112140002,
+          "name": "India"
+        }
+      ],
+      "departments": [
+        {
+          "id": 4011065002,
+          "name": "Talent Acquisition"
+        }
+      ],
+      "updated_at": "2026-11-19T23:43:30-05:00",
+      "first_published": "2026-11-16T19:18:24-05:00",
+      "pay_input_ranges": [],
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;"
+    },
+    {
+      "id": 8771512002,
+      "title": "Backend Engineer, GitLab Orbit",
+      "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8771512002",
+      "location": {
+        "name": "Remote, Canada; Remote, United States"
+      },
+      "offices": [
+        {
+          "id": 4040904002,
+          "name": "United States of America"
+        }
+      ],
+      "departments": [
+        {
+          "id": 4115239002,
+          "name": "Data Engineering"
+        }
+      ],
+      "updated_at": "2026-11-20T11:49:04-05:00",
+      "first_published": "2026-10-23T18:47:07-04:00",
+      "pay_input_ranges": [
+        {
+          "min_cents": 11520000,
+          "max_cents": 16200000,
+          "currency_type": "USD",
+          "title": "United States Salary Range",
+          "blurb": "<p><em>The base salary range for this role is for residents of the&nbsp;United States only.</em></p>"
+        }
+      ],
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;"
+    }
+  ],
+  "meta": {
+    "total": 3
+  }
+}

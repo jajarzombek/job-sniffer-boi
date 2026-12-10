@@ -1,0 +1,9 @@
+{
+  "ratings": {
+    "stack": { "rating": 3, "reason": "Ruby on Rails and Go overlap with the Go and Python profile only partly." },
+    "salary": { "rating": 3, "reason": "No pay range is given in the posting." },
+    "stability": { "rating": 5, "reason": "A public company with a long remote track record." },
+    "remote_culture": { "rating": 5, "reason": "GitLab is fully remote and hires in Spain." }
+  },
+  "disqualifiers": []
+}

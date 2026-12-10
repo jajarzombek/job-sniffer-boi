@@ -1,0 +1,62 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "a0b46de3-5617-41cc-8623-2be9b6fd6b49",
+      "title": "Head of Ecosystem",
+      "department": "Engineering",
+      "team": "Product Engineering",
+      "employmentType": "FullTime",
+      "location": "Remote, AMER",
+      "secondaryLocations": [],
+      "publishedAt": "2026-11-10T16:33:17.148+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/supabase/a0b46de3-5617-41cc-8623-2be9b6fd6b49",
+      "applyUrl": "https://jobs.ashbyhq.com/supabase/a0b46de3-5617-41cc-8623-2be9b6fd6b49/application",
+      "descriptionPlain": "Supabase is the Postgres development platform, built by developers for developers.",
+      "compensation": {
+        "compensationTierSummary": null
+      }
+    },
+    {
+      "id": "c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "title": "Support Engineer (EMEA)",
+      "department": "Support",
+      "team": "Support",
+      "employmentType": "FullTime",
+      "location": "Remote, EMEA",
+      "secondaryLocations": [],
+      "publishedAt": "2025-05-30T20:36:32.528+00:00",
+      "isListed": true,
+      "isRemote": null,
+      "workplaceType": null,
+      "jobUrl": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "applyUrl": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e/application",
+      "descriptionPlain": "Supabase is the Postgres development platform, built by developers for developers.",
+      "compensation": {
+        "compensationTierSummary": null
+      }
+    },
+    {
+      "id": "e569b7f7-fa8f-4139-86f6-4f52b456882d",
+      "title": "Software Engineer - Auth",
+      "department": "Engineering",
+      "team": "Auth",
+      "employmentType": "FullTime",
+      "location": "Remote, Global",
+      "secondaryLocations": [],
+      "publishedAt": "2026-04-08T14:16:04.915+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/supabase/e569b7f7-fa8f-4139-86f6-4f52b456882d",
+      "applyUrl": "https://jobs.ashbyhq.com/supabase/e569b7f7-fa8f-4139-86f6-4f52b456882d/application",
+      "descriptionPlain": "Supabase is the Postgres development platform, built by developers for developers.",
+      "compensation": {
+        "compensationTierSummary": null
+      }
+    }
+  ]
+}

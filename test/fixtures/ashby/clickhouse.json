@@ -1,0 +1,129 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "31500bec-b690-4795-b4d6-0dce06a4c180",
+      "title": "Langfuse - Senior Backend Engineer",
+      "department": "Engineering",
+      "team": "Engineering",
+      "employmentType": "FullTime",
+      "location": "Germany",
+      "secondaryLocations": [
+        {
+          "location": "Portugal"
+        },
+        {
+          "location": "France"
+        },
+        {
+          "location": "Spain"
+        },
+        {
+          "location": "Italy"
+        },
+        {
+          "location": "The Netherlands"
+        }
+      ],
+      "publishedAt": "2026-09-18T13:25:09.032+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Hybrid",
+      "jobUrl": "https://jobs.ashbyhq.com/clickhouse/31500bec-b690-4795-b4d6-0dce06a4c180",
+      "applyUrl": "https://jobs.ashbyhq.com/clickhouse/31500bec-b690-4795-b4d6-0dce06a4c180/application",
+      "descriptionPlain": "WHY BACKEND ENGINEERING AT LANGFUSE Your work will have an outsized impact.",
+      "compensation": {
+        "compensationTierSummary": "€90K – €160K • Offers Equity"
+      }
+    },
+    {
+      "id": "3504db6e-e54e-4066-ac66-7ce65b7b2274",
+      "title": "Senior Backend Engineer - ClickStack",
+      "department": "Engineering",
+      "team": "Engineering",
+      "employmentType": "FullTime",
+      "location": "United States",
+      "secondaryLocations": [
+        {
+          "location": "Canada"
+        },
+        {
+          "location": "United Kingdom"
+        },
+        {
+          "location": "Australia"
+        },
+        {
+          "location": "The Netherlands"
+        }
+      ],
+      "publishedAt": "2026-04-02T12:26:31.578+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/clickhouse/3504db6e-e54e-4066-ac66-7ce65b7b2274",
+      "applyUrl": "https://jobs.ashbyhq.com/clickhouse/3504db6e-e54e-4066-ac66-7ce65b7b2274/application",
+      "descriptionPlain": "Join us in revolutionizing Observability for Developers!",
+      "compensation": {
+        "compensationTierSummary": "$170K – $250K • Offers Equity • Multiple Ranges"
+      }
+    },
+    {
+      "id": "2fdde21b-48de-419f-96e6-b0016c7133e1",
+      "title": "Senior Software Engineer - Cloud Infrastructure - (Canada Remote)",
+      "department": "Engineering",
+      "team": "Engineering",
+      "employmentType": "FullTime",
+      "location": "Canada",
+      "secondaryLocations": [],
+      "publishedAt": "2026-11-18T14:22:30.414+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/clickhouse/2fdde21b-48de-419f-96e6-b0016c7133e1",
+      "applyUrl": "https://jobs.ashbyhq.com/clickhouse/2fdde21b-48de-419f-96e6-b0016c7133e1/application",
+      "descriptionPlain": "About the Team The Cloud Infrastructure Engineering team builds and manages the foundational blocks of ClickHouse Cloud data plane end-to-end.",
+      "compensation": {
+        "compensationTierSummary": "CA$150K – CA$230K • Offers Equity"
+      }
+    },
+    {
+      "id": "5f1e2a7c-0b3d-4c8e-9a61-2d7f4b8c1e90",
+      "title": "Senior AI Engineer, Forward Deployed",
+      "department": "Engineering",
+      "team": "Field Engineering",
+      "employmentType": "FullTime",
+      "location": "Europe",
+      "secondaryLocations": [],
+      "publishedAt": "2026-10-20T09:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/clickhouse/5f1e2a7c-0b3d-4c8e-9a61-2d7f4b8c1e90",
+      "applyUrl": "https://jobs.ashbyhq.com/clickhouse/5f1e2a7c-0b3d-4c8e-9a61-2d7f4b8c1e90/application",
+      "descriptionPlain": "Work on site with customers across Europe to deploy AI agents on ClickHouse. Expect frequent client visits.",
+      "compensation": {
+        "compensationTierSummary": "€100K – €140K • Offers Equity"
+      }
+    },
+    {
+      "id": "9c4b7d21-6e8a-4f3b-b215-7a0e5c3d9f48",
+      "title": "Senior Fullstack Engineer",
+      "department": "Engineering",
+      "team": "Cloud Console",
+      "employmentType": "FullTime",
+      "location": "Europe",
+      "secondaryLocations": [],
+      "publishedAt": "2026-10-21T09:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "jobUrl": "https://jobs.ashbyhq.com/clickhouse/9c4b7d21-6e8a-4f3b-b215-7a0e5c3d9f48",
+      "applyUrl": "https://jobs.ashbyhq.com/clickhouse/9c4b7d21-6e8a-4f3b-b215-7a0e5c3d9f48/application",
+      "descriptionPlain": "Build the ClickHouse Cloud console in TypeScript and React.",
+      "compensation": {
+        "compensationTierSummary": "€100K – €140K • Offers Equity"
+      }
+    }
+  ]
+}

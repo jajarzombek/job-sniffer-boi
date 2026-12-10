@@ -1,0 +1,14 @@
+{
+  "location": {
+    "accept": ["Germany", "Deutschland", "EU", "European Union", "Europe", "EMEA"],
+    "unspecified": ["Remote", "Anywhere", "Worldwide", "Global"]
+  },
+  "title": {
+    "keywords": ["backend", "back-end", "back end", "software engineer", "platform engineer"],
+    "exclude": []
+  },
+  "level": {
+    "accept": ["senior", "sr", "staff", "lead"],
+    "exclude": ["junior", "jr", "intern", "internship"]
+  }
+}

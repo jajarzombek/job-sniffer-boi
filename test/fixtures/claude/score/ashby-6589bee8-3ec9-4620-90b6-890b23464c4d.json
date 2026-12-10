@@ -1,0 +1,15 @@
+{
+  "ratings": {
+    "stack": { "rating": 4, "reason": "Node and PostgreSQL fit the profile's backend focus." },
+    "salary": {
+      "rating": 3,
+      "reason": "No compensation is given, so the threshold cannot be confirmed."
+    },
+    "stability": {
+      "rating": 4,
+      "reason": "A funded developer-tools company with a growing customer base."
+    },
+    "remote_culture": { "rating": 5, "reason": "The team works fully remote across time zones." }
+  },
+  "disqualifiers": []
+}

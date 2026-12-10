@@ -1,0 +1,9 @@
+{
+  "ratings": {
+    "stack": { "rating": 6, "reason": "The backend and database stack fits the profile well." },
+    "salary": { "rating": 5, "reason": "The range starts above the target." },
+    "stability": { "rating": 4, "reason": "A well-funded database company." },
+    "remote_culture": { "rating": 5, "reason": "Fully remote in Europe." }
+  },
+  "disqualifiers": []
+}

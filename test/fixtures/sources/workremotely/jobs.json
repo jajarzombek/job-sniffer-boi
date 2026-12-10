@@ -1,0 +1,62 @@
+{
+  "jobs": [
+    {
+      "id": "ashby:horizon3ai:5230b789",
+      "company": "Horizon3",
+      "title": "Senior Sales Engineer, CEE",
+      "locations": ["Poland"],
+      "eu_status": "some",
+      "eligible": ["PL", "ES"]
+    },
+    {
+      "id": "greenhouse:xtb:fdc49352",
+      "company": "XTB",
+      "title": "Senior C++ Software Engineer",
+      "locations": ["Warsaw, Poland"],
+      "eu_status": "some",
+      "eligible": ["PL", "ES"]
+    },
+    {
+      "id": "teamtailor:securitas:8359254",
+      "company": "Securitas",
+      "title": "Bid & Estimation Engineer",
+      "locations": ["Dublin, Ireland"],
+      "eu_status": "some",
+      "eligible": ["IE"]
+    },
+    {
+      "id": "ashby:newxel:98c8f238",
+      "company": "Newxel",
+      "title": "Python Tech Lead / Scrum Master (NXJ-229)",
+      "locations": ["Poland", "Romania", "Bulgaria", "Hungary", "Ukraine"],
+      "eu_status": "some",
+      "eligible": ["PL", "ES", "RO", "BG", "HU", "UA"]
+    },
+    {
+      "id": "lever:globex:unknown-1",
+      "company": "Globex",
+      "title": "Backend Engineer",
+      "locations": ["Remote"],
+      "eu_status": "unknown",
+      "eligible": []
+    },
+    {
+      "id": "ashby:supabase:fixture",
+      "company": "Supabase",
+      "title": "Software Engineer - Auth",
+      "locations": ["Remote, Global"],
+      "eu_status": "worldwide",
+      "eligible": []
+    },
+    {
+      "id": "greenhouse:xtb:a1b2c3d4",
+      "company": "XTB",
+      "title": "Senior Java Developer",
+      "locations": ["Warsaw, Poland"],
+      "eu_status": "some",
+      "eligible": ["PL"]
+    }
+  ],
+  "count": 7,
+  "updated_at": "2026-12-09T06:00:00+00:00"
+}

@@ -1,0 +1,42 @@
+schema: spec-driven
+
+context: |
+  Project: job-sniffer-boi, a local radar for fully remote jobs open to the country you work from, with
+  company research that supports a job decision (Node 24, TypeScript by type stripping,
+  node:sqlite, node:http, claude -p for judgment).
+  Read AGENTS.md and docs/architecture.md before proposing anything.
+  All artifacts must be written in English. Keep OpenSpec structural headings and SHALL/MUST
+  keywords in English.
+  Specs describe externally observable behavior (CLI output and exit codes, dashboard HTTP
+  responses, dossier files, database state visible through the CLI or dashboard), not
+  implementation.
+  Capabilities: offers, filtering, discovery, scoring, research, dashboard.
+
+rules:
+  proposal:
+    - State which capability(ies) the change touches
+    - Always state what is out of scope
+    - Keep proposals under 500 words
+  specs:
+    - Every requirement needs at least one Given/When/Then scenario
+    - "Use the ubiquitous language: company, offer, source (aggregator), ATS, hard filter, quick verification, deep research, dossier, score, disqualifier, intermediary"
+    - Include the failure contract for failure scenarios (CLI exit 0/1/2 with the failing source named; dashboard JSON error with 400/403/404/500)
+    - Any requirement that sends third-party text to claude -p states the allowed tools and that the output is schema-validated
+  design:
+    - Name the modules, CLI commands, tables and endpoints involved
+    - Keep it minimal; justify any abstraction beyond modules of functions and the shared ATS adapter shape
+    - Network and claude -p are reached only through the fetchText and runClaude seams
+  tasks:
+    - Order tasks so each one can be delivered test-first and leaves npm run check green
+    - Each task names the test that verifies it; a fix or guard also states that the test fails without it
+    - Tests never touch the network or claude -p; use recorded fixtures and the fake runner
+    - Keep tasks small enough for a single focused PR slice
+
+operations:
+  apply:
+    guidance:
+      - Implement test-first and follow AGENTS.md; finish only when npm run check passes
+      - Never merge; open or update the PR and report
+  archive:
+    guidance:
+      - Summarize the archive outcome before finishing

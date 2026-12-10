@@ -1,0 +1,7 @@
+node_modules/
+data/
+companies/
+test/fixtures/
+package-lock.json
+.agents/
+.claude/worktrees/

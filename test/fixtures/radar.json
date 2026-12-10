@@ -1,0 +1,5 @@
+{
+  "country": { "code": "ES", "name": "Spain" },
+  "currency": "EUR",
+  "salary": { "minPerYear": 70000, "targetPerYear": 85000 }
+}

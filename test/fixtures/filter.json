@@ -1,0 +1,31 @@
+{
+  "location": {
+    "accept": ["Spain", "España", "EU", "European Union", "Europe", "EMEA"],
+    "unspecified": ["Remote", "Anywhere", "Worldwide", "Global"]
+  },
+  "title": {
+    "keywords": [
+      "fullstack",
+      "full-stack",
+      "full stack",
+      "frontend",
+      "front-end",
+      "front end",
+      "backend",
+      "back-end",
+      "back end",
+      "software engineer",
+      "AI engineer",
+      "ML engineer",
+      "machine learning engineer",
+      "agent",
+      "agents",
+      "agentic"
+    ],
+    "exclude": []
+  },
+  "level": {
+    "accept": ["senior", "sr", "staff", "lead"],
+    "exclude": ["junior", "jr", "intern", "internship", "manager"]
+  }
+}
